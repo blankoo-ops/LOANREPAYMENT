@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loan Repayment</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f6fb;
+margin:0;
+padding:0;
+}
+
+.container{
+width:420px;
+margin:80px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+color:#333;
+}
+
+.info{
+margin-top:25px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+.label{
+color:#666;
+}
+
+.value{
+font-weight:bold;
+color:#222;
+}
+
+.paybtn{
+margin-top:30px;
+width:100%;
+padding:14px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+.paybtn:hover{
+background:#1e4fd8;
+}
+
+.footer{
+text-align:center;
+margin-top:15px;
+font-size:12px;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Repayment Details</h2>
+
+<div class="info">
+
+<div class="row">
+<div class="label">Customer Name</div>
+<div class="value" id="customerName">Awais Chutiya</div>
+</div>
+
+<div class="row">
+<div class="label">Order ID</div>
+<div class="value" id="orderId">S202603121027U5T5H</div>
+</div>
+
+<div class="row">
+<div class="label">Amount</div>
+<div class="value" id="amount">₹1000</div>
+</div>
+
+<div class="row">
+<div class="label">Due Date</div>
+<div class="value" id="date">12 Mar 2026</div>
+</div>
+
+</div>
+
+<button class="paybtn" onclick="goToPayment()">
+Repay Now
+</button>
+
+<div class="footer">
+Secure repayment portal
+</div>
+
+</div>
+
+<script>
+
+function goToPayment(){
+
+// CHANGE THIS PAYMENT LINK
+var paymentURL = "https://example-payment.com/pay";
+
+window.location.href = paymentURL;
+
+}
+
+</script>
+
+</body>
+</html>
